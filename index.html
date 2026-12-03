@@ -212,7 +212,7 @@
   .stat-card {
     background: var(--bg);
     border: 1px solid var(--border);
-    padding: 1rem 1.25rem;
+    padding: 1rem 0.75rem;
     border-radius: 4px;
     text-align: center;
   }
@@ -231,10 +231,13 @@
     line-height: 1.1;
     font-variant-numeric: lining-nums;
     font-feature-settings: "lnum" 1;
+    white-space: nowrap;
     margin-bottom: 0.35rem;
   }
 
   .stat-card.wide .stat-number { color: var(--accent); }
+
+  .stat-number.long { font-size: 1.45rem; }
 
   .stat-label {
     font-size: 0.82rem;
@@ -655,7 +658,7 @@
           <div class="stat-label">Organic sign‑ups at Respan, to ~480/month</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">94 → 370</div>
+          <div class="stat-number long">94 → 370</div>
           <div class="stat-label">Keywords ranking in the top 3</div>
         </div>
         <div class="stat-card">
